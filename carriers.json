@@ -1,0 +1,668 @@
+{
+  "Egypt": {
+    "country": "Egypt",
+    "carriers": [
+      {
+        "id": 1,
+        "name": "Aramex",
+        "logo": "assets/logos/aramex.png",
+        "country": "Egypt",
+        "website": "https://www.aramex.com/eg/en",
+        "tracking": "https://www.aramex.com/track",
+        "returnPortal": "https://www.aramex.com/eg/en/support/help-center",
+        "contact": {
+          "phone": "+20 16996",
+          "email": "CAIcare@aramex.com"
+        },
+        "notes": "Express Shipping",
+        "services": [
+          "Domestic",
+          "International",
+          "Returns"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 1,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 2,
+        "name": "DHL Express",
+        "logo": "assets/logos/dhl.png",
+        "country": "Egypt",
+        "website": "https://www.dhl.com/eg-en/home.html",
+        "tracking": "https://www.dhl.com/eg-en/home/tracking.html",
+        "returnPortal": "https://mydhl.express.dhl",
+        "contact": {
+          "phone": "",
+          "email": ""
+        },
+        "notes": "International Express",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 2,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 3,
+        "name": "FedEx",
+        "logo": "assets/logos/fedex.png",
+        "country": "Egypt",
+        "website": "https://www.fedex.com/en-eg/home.html",
+        "tracking": "https://www.fedex.com/fedextrack/",
+        "returnPortal": "https://www.fedex.com/en-eg/customer-support/contact.html",
+        "contact": {
+          "phone": "08000060373",
+          "email": ""
+        },
+        "notes": "Express Delivery",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 3,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 4,
+        "name": "UPS",
+        "logo": "assets/logos/ups.png",
+        "country": "Egypt",
+        "website": "https://www.ups.com/eg",
+        "tracking": "https://www.ups.com/track",
+        "returnPortal": "",
+        "contact": {
+          "phone": "+20 2 33049461",
+          "email": "sales@ups.com.eg"
+        },
+        "notes": "Customer Support",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 4,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 5,
+        "name": "Egypt Post",
+        "logo": "assets/logos/egyptpost.png",
+        "country": "Egypt",
+        "website": "https://www.egyptpost.org",
+        "tracking": "https://track.egyptpost.org",
+        "returnPortal": "",
+        "contact": {
+          "phone": "16789",
+          "email": ""
+        },
+        "notes": "National Postal Service",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 5,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 6,
+        "name": "Bosta",
+        "logo": "assets/logos/bosta.png",
+        "country": "Egypt",
+        "website": "https://bosta.co",
+        "tracking": "https://bosta.co/en-eg/tracking-shipment/",
+        "returnPortal": "",
+        "contact": {
+          "phone": "19043",
+          "email": ""
+        },
+        "notes": "Last Mile Delivery",
+        "services": [
+          "Domestic",
+          "Returns"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 6,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 7,
+        "name": "Mylerz",
+        "logo": "assets/logos/mylerz.png",
+        "country": "Egypt",
+        "website": "https://www.mylerz.com",
+        "tracking": "",
+        "returnPortal": "",
+        "contact": {
+          "phone": "02 33336871",
+          "email": ""
+        },
+        "notes": "E-commerce Logistics",
+        "services": [
+          "Domestic",
+          "Returns"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 7,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 8,
+        "name": "iMile",
+        "logo": "assets/logos/imile.png",
+        "country": "Egypt",
+        "website": "https://www.imile.com",
+        "tracking": "https://www.imile.com/track",
+        "returnPortal": "",
+        "contact": {
+          "phone": "",
+          "email": ""
+        },
+        "notes": "Last Mile Delivery",
+        "services": [
+          "Domestic",
+          "Returns"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": false,
+        "status": "Active",
+        "priority": 8,
+        "lastUpdated": ""
+      },
+      {
+        "id": 9,
+        "name": "J&T Express",
+        "logo": "assets/logos/jt.png",
+        "country": "Egypt",
+        "website": "https://www.jtexpress.com",
+        "tracking": "https://www.jtexpress.com/track",
+        "returnPortal": "",
+        "contact": {
+          "phone": "15885",
+          "email": ""
+        },
+        "notes": "Express Delivery",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 9,
+        "lastUpdated": "2026-07-16"
+      }
+    ]
+  },
+  "Saudi Arabia": {
+    "country": "Saudi Arabia",
+    "carriers": [
+      {
+        "id": 10,
+        "name": "Aramex",
+        "logo": "assets/logos/aramex.png",
+        "country": "Saudi Arabia",
+        "website": "https://www.aramex.com/sa/en",
+        "tracking": "https://www.aramex.com/track",
+        "returnPortal": "https://www.aramex.com/sa/en/support",
+        "contact": {
+          "phone": "920027447",
+          "email": "support@aramex.com"
+        },
+        "notes": "Express Shipping",
+        "services": [
+          "Domestic",
+          "International",
+          "Returns"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 1,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 11,
+        "name": "DHL Express",
+        "logo": "assets/logos/dhl.png",
+        "country": "Saudi Arabia",
+        "website": "https://www.dhl.com/sa-en/home.html",
+        "tracking": "https://www.dhl.com/global-en/home/tracking.html",
+        "returnPortal": "",
+        "contact": {
+          "phone": "920003450",
+          "email": ""
+        },
+        "notes": "International Express",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 2,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 12,
+        "name": "FedEx",
+        "logo": "assets/logos/fedex.png",
+        "country": "Saudi Arabia",
+        "website": "https://www.fedex.com/en-sa/home.html",
+        "tracking": "https://www.fedex.com/fedextrack/",
+        "returnPortal": "",
+        "contact": {
+          "phone": "8008501520",
+          "email": ""
+        },
+        "notes": "Express Delivery",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 3,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 13,
+        "name": "UPS",
+        "logo": "assets/logos/ups.png",
+        "country": "Saudi Arabia",
+        "website": "https://www.ups.com/sa",
+        "tracking": "https://www.ups.com/track",
+        "returnPortal": "",
+        "contact": {
+          "phone": "920002555",
+          "email": ""
+        },
+        "notes": "Parcel Delivery",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 4,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 14,
+        "name": "SPL (Saudi Post)",
+        "logo": "assets/logos/spl.png",
+        "country": "Saudi Arabia",
+        "website": "https://splonline.com.sa",
+        "tracking": "https://splonline.com.sa/en/tracking",
+        "returnPortal": "",
+        "contact": {
+          "phone": "19992",
+          "email": ""
+        },
+        "notes": "National Postal Service",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 5,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 15,
+        "name": "SMSA Express",
+        "logo": "assets/logos/smsa.png",
+        "country": "Saudi Arabia",
+        "website": "https://www.smsaexpress.com",
+        "tracking": "https://www.smsaexpress.com/tracking",
+        "returnPortal": "",
+        "contact": {
+          "phone": "920009999",
+          "email": ""
+        },
+        "notes": "Express & E-commerce",
+        "services": [
+          "Domestic",
+          "International",
+          "Returns"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 6,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 16,
+        "name": "Naqel Express",
+        "logo": "assets/logos/naqel.png",
+        "country": "Saudi Arabia",
+        "website": "https://www.naqel.com",
+        "tracking": "https://www.naqel.com/tracking",
+        "returnPortal": "",
+        "contact": {
+          "phone": "920020505",
+          "email": ""
+        },
+        "notes": "Amazon Logistics Partner",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 7,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 17,
+        "name": "iMile",
+        "logo": "assets/logos/imile.png",
+        "country": "Saudi Arabia",
+        "website": "https://www.imile.com",
+        "tracking": "https://www.imile.com/track",
+        "returnPortal": "",
+        "contact": {
+          "phone": "",
+          "email": ""
+        },
+        "notes": "Last Mile Delivery",
+        "services": [
+          "Domestic",
+          "Returns"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 8,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 18,
+        "name": "J&T Express",
+        "logo": "assets/logos/jt.png",
+        "country": "Saudi Arabia",
+        "website": "https://www.jtexpress.sa",
+        "tracking": "https://www.jtexpress.sa/track",
+        "returnPortal": "",
+        "contact": {
+          "phone": "8001010008",
+          "email": ""
+        },
+        "notes": "Express Delivery",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 9,
+        "lastUpdated": "2026-07-16"
+      }
+    ]
+  },
+  "UAE": {
+    "country": "UAE",
+    "carriers": [
+      {
+        "id": 19,
+        "name": "Aramex",
+        "logo": "assets/logos/aramex.png",
+        "country": "UAE",
+        "website": "https://www.aramex.com/ae/en",
+        "tracking": "https://www.aramex.com/track",
+        "returnPortal": "https://www.aramex.com/ae/en/support",
+        "contact": {
+          "phone": "600544000",
+          "email": ""
+        },
+        "notes": "Express Shipping",
+        "services": [
+          "Domestic",
+          "International",
+          "Returns"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 1,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 20,
+        "name": "DHL Express",
+        "logo": "assets/logos/dhl.png",
+        "country": "UAE",
+        "website": "https://www.dhl.com/ae-en/home.html",
+        "tracking": "https://www.dhl.com/global-en/home/tracking.html",
+        "returnPortal": "",
+        "contact": {
+          "phone": "600567567",
+          "email": ""
+        },
+        "notes": "International Express",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 2,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 21,
+        "name": "FedEx",
+        "logo": "assets/logos/fedex.png",
+        "country": "UAE",
+        "website": "https://www.fedex.com/en-ae/home.html",
+        "tracking": "https://www.fedex.com/fedextrack/",
+        "returnPortal": "",
+        "contact": {
+          "phone": "80033339",
+          "email": ""
+        },
+        "notes": "Express Delivery",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 3,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 22,
+        "name": "UPS",
+        "logo": "assets/logos/ups.png",
+        "country": "UAE",
+        "website": "https://www.ups.com/ae",
+        "tracking": "https://www.ups.com/track",
+        "returnPortal": "",
+        "contact": {
+          "phone": "8007425877",
+          "email": ""
+        },
+        "notes": "Parcel Delivery",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 4,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 23,
+        "name": "Emirates Post",
+        "logo": "assets/logos/emiratespost.png",
+        "country": "UAE",
+        "website": "https://www.emiratespost.ae",
+        "tracking": "https://www.emiratespost.ae",
+        "returnPortal": "",
+        "contact": {
+          "phone": "600599999",
+          "email": ""
+        },
+        "notes": "National Postal Service",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 5,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 24,
+        "name": "iMile",
+        "logo": "assets/logos/imile.png",
+        "country": "UAE",
+        "website": "https://www.imile.com",
+        "tracking": "https://www.imile.com/track",
+        "returnPortal": "",
+        "contact": {
+          "phone": "",
+          "email": ""
+        },
+        "notes": "Last Mile Delivery",
+        "services": [
+          "Domestic",
+          "Returns"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 6,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 25,
+        "name": "Quiqup",
+        "logo": "assets/logos/quiqup.png",
+        "country": "UAE",
+        "website": "https://www.quiqup.com",
+        "tracking": "",
+        "returnPortal": "",
+        "contact": {
+          "phone": "",
+          "email": ""
+        },
+        "notes": "Last Mile Delivery",
+        "services": [
+          "Domestic"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 7,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 26,
+        "name": "Shipa Delivery",
+        "logo": "assets/logos/shipa.png",
+        "country": "UAE",
+        "website": "https://shipadelivery.com",
+        "tracking": "",
+        "returnPortal": "",
+        "contact": {
+          "phone": "",
+          "email": ""
+        },
+        "notes": "Amazon Delivery Partner",
+        "services": [
+          "Domestic",
+          "Returns"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 8,
+        "lastUpdated": "2026-07-16"
+      },
+      {
+        "id": 27,
+        "name": "EMX",
+        "logo": "assets/logos/emx.png",
+        "country": "UAE",
+        "website": "https://www.emx.ae",
+        "tracking": "https://www.emx.ae",
+        "returnPortal": "",
+        "contact": {
+          "phone": "600513333",
+          "email": "cs@emx.ae"
+        },
+        "notes": "Express Logistics",
+        "services": [
+          "Domestic",
+          "International"
+        ],
+        "trackingFormats": [],
+        "amazonCarrier": true,
+        "verified": true,
+        "status": "Active",
+        "priority": 9,
+        "lastUpdated": "2026-07-16"
+      }
+    ]
+  }
+}
