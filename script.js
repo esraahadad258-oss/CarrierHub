@@ -1,127 +1,89 @@
-let carrierData = {};
-
-const countrySelect = document.getElementById("country");
-const carrierSelect = document.getElementById("carrier");
-const searchBtn = document.getElementById("searchBtn");
-const result = document.getElementById("result");
+let carriersData = {};
 
 fetch("carriers.json")
-  .then(response => response.json())
-  .then(data => {
-    carrierData = data;
+  .then((response) => response.json())
+  .then((data) => {
+    carriersData = data;
 
-    Object.keys(carrierData).forEach(country => {
+    const countrySelect = document.getElementById("country");
+
+    Object.keys(data).forEach((country) => {
       const option = document.createElement("option");
       option.value = country;
       option.textContent = country;
       countrySelect.appendChild(option);
     });
-  })
-  .catch(error => {
-    console.error("Error loading JSON:", error);
+
+    countrySelect.addEventListener("change", updateCarriers);
+
+    document
+      .getElementById("searchBtn")
+      .addEventListener("click", showCarrier);
   });
 
-countrySelect.addEventListener("change", () => {
+function updateCarriers() {
+  const country = document.getElementById("country").value;
+  const carrierSelect = document.getElementById("carrier");
 
   carrierSelect.innerHTML =
     '<option value="">Select Carrier</option>';
 
-  result.innerHTML = "";
+  if (!country) return;
 
-  const selectedCountry = countrySelect.value;
-
-  if (!selectedCountry) return;
-
-  carrierData[selectedCountry].carriers.forEach(carrier => {
-
+  carriersData[country].carriers.forEach((carrier) => {
     const option = document.createElement("option");
-
     option.value = carrier.id;
-
     option.textContent = carrier.name;
-
     carrierSelect.appendChild(option);
-
   });
+}
 
-});
+function showCarrier() {
+  const country = document.getElementById("country").value;
+  const carrierId = document.getElementById("carrier").value;
 
-searchBtn.addEventListener("click", () => {
+  if (!country || !carrierId) return;
 
-  const country = countrySelect.value;
-  const carrierId = Number(carrierSelect.value);
-
-  if (!country || !carrierId) {
-
-    result.innerHTML =
-      "<p>Please select a country and carrier.</p>";
-
-    return;
-
-  }
-
-  const carrier = carrierData[country].carriers.find(
-    c => c.id === carrierId
+  const carrier = carriersData[country].carriers.find(
+    (c) => c.id == carrierId
   );
 
-  if (!carrier) {
+  document.getElementById("result").innerHTML = `
+    <div class="card">
+      <img src="${carrier.logo}" class="logo" alt="${carrier.name}">
+      <h2>${carrier.name}</h2>
 
-    result.innerHTML = "<p>Carrier not found.</p>";
+      <p><strong>Country:</strong> ${carrier.country}</p>
 
-    return;
+      <p><strong>Website:</strong>
+        <a href="${carrier.website}" target="_blank">
+          Visit Website
+        </a>
+      </p>
 
-  }
+      <p><strong>Tracking:</strong>
+        ${
+          carrier.tracking
+            ? `<a href="${carrier.tracking}" target="_blank">Track Shipment</a>`
+            : "N/A"
+        }
+      </p>
 
-  result.innerHTML = `
+      <p><strong>Return Portal:</strong>
+        ${
+          carrier.returnPortal
+            ? `<a href="${carrier.returnPortal}" target="_blank">Open Return Portal</a>`
+            : "N/A"
+        }
+      </p>
 
-<div class="card">
+      <p><strong>Phone:</strong> ${
+        carrier.contact?.phone || "N/A"
+      }</p>
 
-    <img src="${carrier.logo}" class="logo" alt="${carrier.name}">
-
-    <h2>${carrier.name}</h2>
-
-    <p><strong>Country:</strong> ${carrier.country}</p>
-
-    <p><strong>Phone:</strong> ${carrier.contact.phone || "N/A"}</p>
-
-    <p><strong>Email:</strong> ${carrier.contact.email || "N/A"}</p>
-
-    <p><strong>Website:</strong>
-      <a href="${carrier.website}" target="_blank">
-        Open Website
-      </a>
-    </p>
-
-    <p><strong>Tracking:</strong>
-      <a href="${carrier.tracking}" target="_blank">
-        Track Shipment
-      </a>
-    </p>
-
-    <p><strong>Return Portal:</strong>
-      ${
-        carrier.returnPortal
-          ? `<a href="${carrier.returnPortal}" target="_blank">Open Return Portal</a>`
-          : "N/A"
-      }
-    </p>
-
-    <p><strong>Status:</strong> ${carrier.status}</p>
-
-    <p><strong>Verified:</strong> ${
-      carrier.verified ? "✅ Yes" : "❌ No"
-    }</p>
-
-    <p><strong>Priority:</strong> ${carrier.priority}</p>
-
-    <p><strong>Last Updated:</strong> ${
-      carrier.lastUpdated || "N/A"
-    }</p>
-
-    <p><strong>Notes:</strong> ${carrier.notes}</p>
-
-</div>
-
-`;
-
-});
+      <p><strong>Email:</strong> ${
+        carrier.contact?.email || "N/A"
+      }</p>
+    </div>
+  `;
+}

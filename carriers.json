@@ -19,13 +19,7 @@
           "Domestic",
           "International",
           "Returns"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 1,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 2,
@@ -43,13 +37,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 2,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 3,
@@ -67,13 +55,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 3,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 4,
@@ -91,13 +73,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 4,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 5,
@@ -115,13 +91,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 5,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 6,
@@ -139,13 +109,7 @@
         "services": [
           "Domestic",
           "Returns"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 6,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 7,
@@ -163,13 +127,7 @@
         "services": [
           "Domestic",
           "Returns"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 7,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 8,
@@ -187,13 +145,7 @@
         "services": [
           "Domestic",
           "Returns"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": false,
-        "status": "Active",
-        "priority": 8,
-        "lastUpdated": ""
+        ]
       },
       {
         "id": 9,
@@ -211,13 +163,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 9,
-        "lastUpdated": "2026-07-16"
+        ]
       }
     ]
   },
@@ -241,13 +187,7 @@
           "Domestic",
           "International",
           "Returns"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 1,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 11,
@@ -265,13 +205,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 2,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 12,
@@ -289,13 +223,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 3,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 13,
@@ -313,13 +241,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 4,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 14,
@@ -337,13 +259,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 5,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 15,
@@ -362,13 +278,7 @@
           "Domestic",
           "International",
           "Returns"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 6,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 16,
@@ -386,13 +296,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 7,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 17,
@@ -410,13 +314,7 @@
         "services": [
           "Domestic",
           "Returns"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 8,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 18,
@@ -434,13 +332,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 9,
-        "lastUpdated": "2026-07-16"
+        ]
       }
     ]
   },
@@ -464,13 +356,7 @@
           "Domestic",
           "International",
           "Returns"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 1,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 20,
@@ -488,13 +374,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 2,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 21,
@@ -512,13 +392,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 3,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 22,
@@ -536,13 +410,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 4,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 23,
@@ -560,13 +428,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 5,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 24,
@@ -584,13 +446,7 @@
         "services": [
           "Domestic",
           "Returns"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 6,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 25,
@@ -607,13 +463,7 @@
         "notes": "Last Mile Delivery",
         "services": [
           "Domestic"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 7,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 26,
@@ -631,13 +481,7 @@
         "services": [
           "Domestic",
           "Returns"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 8,
-        "lastUpdated": "2026-07-16"
+        ]
       },
       {
         "id": 27,
@@ -655,13 +499,7 @@
         "services": [
           "Domestic",
           "International"
-        ],
-        "trackingFormats": [],
-        "amazonCarrier": true,
-        "verified": true,
-        "status": "Active",
-        "priority": 9,
-        "lastUpdated": "2026-07-16"
+        ]
       }
     ]
   }
